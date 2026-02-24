@@ -1,0 +1,222 @@
+/* ===============================
+   GLOBAL STYLES
+   =============================== */
+body {
+    font-family: 'Inter', 'Outfit', sans-serif;
+    background-color: #f0fdf4; /* verde muy suave */
+    color: #065f46; /* verde oscuro para textos */
+    min-height: 100vh;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+html.dark body {
+    background-color: #052e16;
+    color: #a7f3d0;
+}
+
+/* ===============================
+   GLASSMORPHISM EFFECT
+   =============================== */
+.glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+html.dark .glass {
+    background: rgba(16, 185, 129, 0.08);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+/* ===============================
+   TABLE STYLING
+   =============================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+thead {
+    background-color: #16a34a; /* verde principal */
+    color: #ffffff;
+}
+
+thead th {
+    padding: 1rem;
+    text-align: center;
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+tbody td {
+    padding: 0.5rem;
+    vertical-align: top;
+    border-bottom: 1px solid #d1fae5;
+}
+
+html.dark tbody td {
+    border-bottom: 1px solid #064e3b;
+}
+
+/* ===============================
+   CLASS BLOCKS / MATERIAS
+   =============================== */
+.class-block {
+    animation: fadeIn 0.3s ease-out;
+    background-color: #dcfce7; /* verde claro */
+    padding: 0.75rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    font-size: 0.875rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.class-block:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+html.dark .class-block {
+    background-color: #064e3b;
+    color: #a7f3d0;
+}
+
+/* ===============================
+   BUTTONS
+   =============================== */
+button {
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 0.5rem;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* GREEN BUTTON */
+.btn-green {
+    background-color: #16a34a;
+    color: white;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+}
+
+.btn-green:hover {
+    background-color: #15803d;
+}
+
+/* ===============================
+   ANIMATIONS
+   =============================== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===============================
+   CREDIT BADGE
+   =============================== */
+#creditos {
+    font-weight: 700;
+    font-size: 1rem;
+    color: #15803d;
+}
+
+html.dark #creditos {
+    color: #a7f3d0;
+}
+
+/* ===============================
+   FOOTER
+   =============================== */
+footer {
+    font-size: 0.875rem;
+    color: #16a34a;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+html.dark footer {
+    color: #a7f3d0;
+}
+
+/* ===============================
+   RESPONSIVE TABLE
+   =============================== */
+@media (max-width: 768px) {
+    thead th {
+        font-size: 0.75rem;
+        padding: 0.5rem;
+    }
+    tbody td {
+        font-size: 0.75rem;
+        padding: 0.25rem;
+    }
+}
+
+/* ===============================
+   SCROLLBAR
+   =============================== */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background-color: #16a34a;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: #15803d;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+    background-color: #065f46;
+}
+html.dark ::-webkit-scrollbar-thumb:hover {
+    background-color: #047857;
+}
+
+/* ===============================
+   MODAL
+   =============================== */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.modal.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    text-align: center;
+    max-width: 400px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+html.dark .modal-content {
+    background: #064e3b;
+    color: #a7f3d0;
+}
