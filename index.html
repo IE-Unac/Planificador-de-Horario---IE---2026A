@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es" class="transition-colors duration-500">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Horario Profesional 2026</title>
+<meta name="theme-color" content="#16a34a">
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+/* Animaciones */
+@keyframes fadeIn {
+from { opacity:0; transform:translateY(10px);}
+to { opacity:1; transform:translateY(0);}
+}
+
+.class-block{
+animation: fadeIn .3s ease-out;
+transition: all .2s ease;
+}
+
+.class-block:hover{
+transform: scale(1.03);
+z-index:10;
+}
+
+.glass{
+background: rgba(255,255,255,.7);
+backdrop-filter: blur(12px);
+}
+
+html.dark .glass{
+background: rgba(16,185,129,.08);
+}
+</style>
+</head>
+
+<body class="bg-gradient-to-br from-green-50 via-emerald-50 to-lime-50 
+dark:from-[#052e16] dark:via-[#022c22] dark:to-[#064e3b]
+text-slate-800 dark:text-slate-200 min-h-screen transition-colors duration-500">
+
+<div class="min-h-screen flex flex-col">
+
+<!-- HEADER -->
+<header class="p-6">
+
+<div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+
+<div>
+<h1 class="text-3xl font-bold text-green-700 dark:text-green-400">
+Sistema de Horario 2026
+</h1>
+<p class="text-sm text-slate-600 dark:text-slate-400">
+Panel académico profesional
+</p>
+</div>
+
+<div class="flex items-center gap-4">
+
+<div class="glass px-4 py-2 rounded-xl shadow border border-green-200 dark:border-green-800">
+<span class="text-sm font-semibold">Créditos:</span>
+<span id="creditos" class="font-bold text-green-600 dark:text-green-400">18</span>
+</div>
+
+<button onclick="toggleDark()" 
+class="px-4 py-2 bg-green-600 hover:bg-green-700 text-white rounded-lg shadow transition">
+Modo
+</button>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- CONTENIDO -->
+<main class="flex-1 p-6">
+
+<div class="max-w-6xl mx-auto overflow-x-auto rounded-2xl shadow-xl">
+
+<table class="w-full border-collapse bg-white dark:bg-[#063a2f] rounded-2xl overflow-hidden">
+
+<thead class="bg-green-600 text-white">
+<tr>
+<th class="p-4 text-left">Hora</th>
+<th class="p-4">Lunes</th>
+<th class="p-4">Martes</th>
+<th class="p-4">Miércoles</th>
+<th class="p-4">Jueves</th>
+<th class="p-4">Viernes</th>
+</tr>
+</thead>
+
+<tbody class="text-center">
+
+<tr class="border-b dark:border-green-800">
+<td class="p-4 font-semibold">8:00 - 9:00</td>
+
+<td class="p-2">
+<div class="class-block bg-green-100 dark:bg-green-800 p-3 rounded-lg shadow text-sm">
+Matemáticas<br>
+<span class="text-xs opacity-70">Aula 203</span>
+</div>
+</td>
+
+<td></td>
+
+<td class="p-2">
+<div class="class-block bg-emerald-100 dark:bg-emerald-800 p-3 rounded-lg shadow text-sm">
+Programación<br>
+<span class="text-xs opacity-70">Lab 5</span>
+</div>
+</td>
+
+<td></td>
+<td></td>
+</tr>
+
+<tr class="border-b dark:border-green-800">
+<td class="p-4 font-semibold">9:00 - 10:00</td>
+
+<td></td>
+
+<td class="p-2">
+<div class="class-block bg-lime-100 dark:bg-lime-800 p-3 rounded-lg shadow text-sm">
+Física<br>
+<span class="text-xs opacity-70">Aula 101</span>
+</div>
+</td>
+
+<td></td>
+
+<td class="p-2">
+<div class="class-block bg-green-200 dark:bg-green-700 p-3 rounded-lg shadow text-sm">
+Historia<br>
+<span class="text-xs opacity-70">Aula 305</span>
+</div>
+</td>
+
+<td></td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="text-center p-4 text-sm text-green-700 dark:text-green-400">
+© 2026 Sistema Académico Profesional
+</footer>
+
+</div>
+
+<script>
+function toggleDark(){
+document.documentElement.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
